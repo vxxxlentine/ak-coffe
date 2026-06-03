@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Chocolate Cookie",
+    "description": "Свежая выпечка",
+    "price": 80,
+    "image": "cookie",
+    "type": "cookie"
+  },
+  {
+    "name": "Chocolate Croissant",
+    "description": "Свежая выпечка",
+    "price": 120,
+    "image": "cruassan",
+    "type": "croissant"
+  },
+  {
+    "name": "Coffee",
+    "description": "Свежий кофе",
+    "price": 110,
+    "image": "coffe",
+    "type": "coffee"
+  },
+  {
+    "name": "Ice Latte",
+    "description": "Холодный латте",
+    "price": 125,
+    "image": "icelatte",
+    "type": "iceLatte"
+  }
+]
